@@ -53,7 +53,6 @@ stateDiagram-v2
 src/           Verilog design files (top level: Top_Module.v)
 sim/           Testbenches
 constraints/   Vending_Machine.ucf
-docs/          Presentation slides
 ```
 
 ## How to run
@@ -80,7 +79,7 @@ Simulated in Verilator with shortened timing parameters.
 | tb_Debouncer | 13 checks passed |
 | tb_Top_Module | 66 checks passed |
 
-ISE synthesis and physical board testing are still pending for this version (V4).
+ISE synthesis and physical board testing are still pending for this version .
 
 ## Author
 
