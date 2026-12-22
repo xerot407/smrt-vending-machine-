@@ -46,7 +46,19 @@ stateDiagram-v2
     S4 --> S5: after 3 s
     S5 --> S0: after 2 s
 ```
+## Design overview
 
+### Top module
+![Top module connections](Slide12.PNG)
+
+### Datapath
+![Datapath connections](Slide3.PNG)
+
+### Control path
+![Control path and SMD implementation](Slide11.PNG)
+
+### State diagram
+![Control FSM state diagram](Slide16.PNG)
 ## Repository structure
 
 ```
